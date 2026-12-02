@@ -3,3 +3,6 @@ title: Stephen J Bobick
 tagline:  Engineering Leader in Washington State
 description:  Engineering leader in Washington State
 logo:  /images/stephen-bobick.jpg
+permalink:  /blog/:title/
+plugins:
+  - jekyll-sitemap
