@@ -1,8 +1,8 @@
 ---
 layout:  default
 ---
-![Stephen J Bobick, Engineering Leader in Washington](/images/stephen-bobick.jpg)
-# Stephen J. Bobick
+![Stephen J Bobick, Engineering Leader in Washington](/images/stephen-bobick.jpg) 
+# About Me
 
 I am an engineering leader with over 15 of years of management experience and over fifteen years of hands-on software development across biotech, 
 SaaS, e-commerce, and AI-first startups. I have a proven track record scaling engineering organizations from startup through IPO, leading 
