@@ -9,4 +9,6 @@ SaaS, e-commerce, and AI-first startups. I have a proven track record scaling en
 distributed cloud systems at enterprise scale, and driving AI-first development transformation.  I have deep expertise in cloud infrastructure,
 distributed systems, data engineering, and organizational leadership.
 
+[Blog](/blog)
+
 [LinkedIn](https://www.linkedin.com/in/stephen-bobick) 
