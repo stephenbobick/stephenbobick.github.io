@@ -1,6 +1,7 @@
 ---
 layout:  default
 ---
+![Stephen J Bobick, Engineering Leader in Washington](/images/stephen-bobick.jpg)
 # Stephen J. Bobick
 
 I am an engineering leader with over 15 of years of management experience and over fifteen years of hands-on software development across biotech, 
