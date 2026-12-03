@@ -41,7 +41,7 @@ and expressive syntactic sugar (first XML, then annotations).  SQL now moved to 
 I noticed that I had a distinct advantage using the new technology because I had done it the hard way, and knew how the underlying systems actually worked.  By contrast,
 those who jumped straight to, say, Hibernate struggled.  I often heard "Hibernate sucks" - usually with complaints about how it didn't do what the developer 
 thought, but this usually came from not understanding what was happening under the covers.  It seems we have a similar potential here with generative AI.
-If you don't keep on top of what the tool is doing, you will get frustrated.  Moreover your product's quality
+If you don't keep on top of what the tool is doing, you will get frustrated.  Moreover, your product's quality
 and operational posture will likely suffer.  If you rely on trial and error until something seems okay, without understanding why, it isn't good enough.
 
 ## Another Lesson from Web App Prototyping Frameworks
@@ -49,7 +49,7 @@ I'm similarly reminded of struggles folks had with Ruby on Rails (or Groovy on G
 and mapping database entities to working prototypes quickly.  Starting from code, generating tables, then generating web pages to perform
 CRUD operations was the norm, and done too quickly just led to problems.  Teams would ship generated scaffolding as production code.  I recall a project I worked on
 where the team relied on Groovy on Grails to generate about 100 tables
-and 100 interfaces to edit them.  Users had a horrible user experience creating records in a certain order (child first, then parent), linking them, etc, all because 
+and 100 interfaces to edit them.  Users had a horrible time creating records in a certain order (child first, then parent), linking them, etc, all because 
 the team implemented a naive quick and dirty prototype.  Use cases (user stories) were done backwards - from the interfaces, rather than the correct way - from user-centric
 meaningful workflows.  The result was angry users and pretty terrible code to maintain.  The key missing point was that these frameworks were never intended to be run blindly
 to create prototypes that immediately became production code.  The prototypes needed to be iterated over and refined into user-friendly interfaces that map to user stories - 
@@ -61,7 +61,7 @@ to be used by a craftsperson who wields it masterfully.  This requires understan
 you need to make sure it's doing what you expect.  This applies to generative AI.  
 
 ## What I'd Do About It
-Leaders should encourage their teams to be craftspeople who understand the tool they are using and its output, and uphold best practices.  For AI-generated code, that can mean:
+Leaders should encourage their teams to be craftspeople who understand the tools they are using and the output those tools produce, and uphold best practices.  For AI-generated code, that can mean:
 
 * Code reviews that treat generated code like any other code
 * Tests that act as an executable specification
@@ -69,4 +69,4 @@ Leaders should encourage their teams to be craftspeople who understand the tool 
 * Prompts treated like specs
 
 ---
-*Stephen Bobick is an engineering manager with over 20 years of experience building and leading software teams. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick).  [More writing](/blog)*
+*Stephen Bobick is an engineering manager with over 20 years of experience building and leading software teams. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick). | [More writing](/blog)*
