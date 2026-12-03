@@ -3,13 +3,13 @@ layout:  default
 title:  "Understanding the Code AI Writes: Lessons from Compilers, ORMs, and Rails"
 description:  "An engineering manager's view of AI-generated code, and why powerful abstractions still need people who understand what's underneath."
 ---
-# Context
+## Context
 With the ever increasing use of AI to generate code, the question of codebase understandability has come front and center in
 the software development community - from teams, the managers, to online communities and more.  I see this in a historical perspective as 
 the latest in a long history of paradigm shifts, of which I've lived through many.  I've come to the conclusion that AI-generated code doesn't 
 remove the need to understand code. It moves where that understanding is needed.
 
-# Compilers Hid the Machine. Do LLMs Hide the Code?
+## Compilers Hid the Machine. Do LLMs Hide the Code?
 In college I took the usual courses in Computer Science required at the time, including ones that covered instruction sets, machine programming,
 assembly language, compiler construction, and programming languages (procedural, object-oriented, logical, functional).  There was definitely some
 value in learning to code "the hard way" to understand what is actually going on under the covers - to a point.  The higher-level languages added 
@@ -26,10 +26,10 @@ only required if you were doing things like writing a compiler.  The question no
 language instruction?  I would argue with existing tooling it's a mixed bag.  If you generate code that has a bug, or is missing a user story, how do 
 you figure that out?  Generative AI only does what you ask, and the more specific the instructions, the better the outcome will be.  It can quickly be 
 used to iterate from a relatively loose specification to a more specific one that approaches what you actually want.  But this requires understanding 
-the output at each exploratory iteration.  What differs fundamentally? Compilers are deterministic and rigorously specified, while LLM output isn't, 
-so you have to review it.
+the output at each exploratory iteration.  There is one fundamental difference. A compiler is deterministic and rigorously specified, so the same 
+source always yields the same output. An LLM is neither, which means its output has to be reviewed.
 
-# What ORMs Taught Me About Abstraction
+## What ORMs Taught Me About Abstraction
 My final point in the previous section brings me to the common complaint of "AI slop".  I'm reminded of the days when object-relational mapping 
 frameworks were born.  Prior to them, a well-rounded backend developer needed to understand a lot about SQL and fundamentals of relational databases.
 I recall fondly learning about all the various techniques for ensuring data integrity and performance - referential integrity constraints, check constraints,
@@ -41,10 +41,10 @@ and expressive syntactic sugar (first XML, then annotations).  SQL now moved to 
 I noticed that I had a distinct advantage using the new technology because I had done it the hard way, and knew how the underlying systems actually worked.  Whereas
 those that jumped straight to, say, Hibernate, struggled.  I often heard "Hibernate" sucks - usually with complaints about how it didn't do what the developer 
 thought, but this was based in reality of not understanding what was happening under the covers.  It seems we have a similar potential here with generative AI.
-If you don't keep on top of what the tool is doing (e.g. be careful of your use of instructions for AI), you will get frustrated and quality will likely suffer.  
-Your products operational posture could suffer.  If you rely on trial and error until something seems okay, without understanding why, it isn't good enough.
+If you don't keep on top of what the tool is doing (e.g. be careful of your use of instructions for AI), you will get frustrated.  Moreover your product's quality
+and operational posture  will likely suffer.  If you rely on trial and error until something seems okay, without understanding why, it isn't good enough.
 
-# Another Lesson from Web App Prototyping Frameworks
+## Another Lesson from Web App Prototyping Frameworks
 I'm similarly reminded of struggles folks had with Ruby on Rails (or Groovy on Grails).  These frameworks were designed to leverage convention over configuration 
 and mapping database entities to working prototypes quickly.  Starting from code and generate tables, then generating web pages to perform
 CRUD operations was the norm, and done too quickly just led to problems.  Teams would ship generated scaffolding as production code.  I recall a project I worked on
@@ -55,10 +55,14 @@ meaningful workflows.  The result was angry users and pretty terrible code to ma
 to create prototypes that immediately became production code.  The prototypes needed to be iterated over and refined into user-friendly interfaces that map to user stories - 
 increments of functionality that provide value to a user.  The tool in hands of someone using it carelessly produced slop.
 
-# Summary
+## Summary
 There is a trap in new, powerful, expressive tools.  The more powerful and expressive the tool, the more damage can be done by using it carelessly.  A powerful tool needs
 to be used by a craftsman who wields it masterfully.  This requires understanding of what the tool does for you (so you don't have to), as well as what it is doing, and where
-you need to make sure it's doing what you expect.  This applies to generative AI.  Leaders should encourage their teams to be craftsman who understand the tool they are using and its output, and uphold best practices.  For AI generated artifacts, these can include code reviews for generated code, tests supplementing specifications, requiring engineers to explain what they are merging, and treating LLM tool prompts like specs.
+you need to make sure it's doing what you expect.  This applies to generative AI.  Leaders should encourage their teams to be craftsman who understand the tool they are using and its output, and uphold best practices.  For AI-generated code, that can mean
+* Code reviews that treat generated code like any other code
+* Tests that act as an executable specification
+* Engineers who can explain what they merge
+* Prompts treated like specs
 
 ---
 *Stephen Bobick is an engineering manager with over 20 years of experience building and leading software teams. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick).
