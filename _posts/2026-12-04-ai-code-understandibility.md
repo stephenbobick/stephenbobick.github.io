@@ -69,4 +69,4 @@ Leaders should encourage their teams to be craftspeople who understand the tools
 * Prompts treated like specs
 
 ---
-*Stephen Bobick is an engineering manager with over 20 years of experience building and leading software teams. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick). | [More writing](/blog)*
+*Stephen Bobick is an engineering manager with over 20 years of experience building and leading software teams. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick) | [More writing](/blog)*
