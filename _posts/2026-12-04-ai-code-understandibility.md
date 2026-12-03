@@ -55,5 +55,5 @@ increments of functionality that provide value to a user.  The tool in hands of 
 
 # Summary
 There is a trap in new, powerful, expressive tools.  The more powerful and expressive the tool, the more damage can be done by using it carelessly.  A powerful tool, needs
-to be used by a craftsman who minds safety protocols.  This requires understanding of what the tool does for you (so you don't have to), as well as what it is doing, and where
-you need to make sure it's doing what you expect.
+to be used by a craftsman who wields it masterfully.  This requires understanding of what the tool does for you (so you don't have to), as well as what it is doing, and where
+you need to make sure it's doing what you expect.  This applies to generative AI.
