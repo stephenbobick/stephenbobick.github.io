@@ -3,6 +3,8 @@ layout:  default
 title:  "Understanding the Code AI Writes: Lessons from Compilers, ORMs, and Rails"
 description:  "An engineering manager's view of AI-generated code, and why powerful abstractions still need people who understand what's underneath."
 ---
+# Understanding the Code AI Writes: Lessons from Compilers, ORMs, and Rails
+
 ## Context
 With the ever increasing use of AI to generate code, the question of codebase understandability has come front and center in
 the software development community - from teams and managers to online communities and more.  I see this in a historical perspective as 
