@@ -2,6 +2,7 @@
 layout:  default
 title:  "Understanding the Code AI Writes: Lessons from Compilers, ORMs, and Rails"
 description:  "An engineering manager's view of AI-generated code, and why powerful abstractions still need people who understand what's underneath."
+image: /images/stephen-bobick.jpg
 ---
 # Understanding the Code AI Writes: Lessons from Compilers, ORMs, and Rails
 
