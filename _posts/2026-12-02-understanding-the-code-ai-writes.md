@@ -1,7 +1,7 @@
 ---
 layout:  default
 title:  "Understanding the Code AI Writes: Lessons from Compilers, ORMs, and Rails"
-description:  "An engineering manager's view of AI-generated code, and why powerful abstractions still need people who understand what's underneath."
+description:  "An engineering leader's view of AI-generated code, and why powerful abstractions still need people who understand what's underneath."
 image: /images/stephen-bobick.jpg
 ---
 # Understanding the Code AI Writes: Lessons from Compilers, ORMs, and Rails
@@ -72,4 +72,4 @@ Leaders should encourage their teams to be craftspeople who understand the tools
 * Prompts treated like specs
 
 ---
-*Stephen Bobick is an engineering leader with over 15 of years of management experience and over 15 years of hands-on software development. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick) | [More writing](/blog)*
+*Stephen Bobick is an engineering leader with over 15 years of management experience and over 15 years of hands-on software development. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick) | [More writing](/blog)*
