@@ -1,8 +1,11 @@
 theme: jekyll-theme-midnight
+
 title: Stephen J Bobick
 tagline:  Engineering Leader in Washington State
 description:  Engineering leader in Washington State
 logo:  /images/stephen-bobick.jpg
-permalink:  /blog/:title/
+
+# Ensures that blog posts live at stephenbobick.com/blog/[title] rather than a date-based path (blog posts have a date component in their names)
+permalink: /blog/:title/
 plugins:
   - jekyll-sitemap
