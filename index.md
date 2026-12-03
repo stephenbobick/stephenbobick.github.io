@@ -11,4 +11,7 @@ distributed systems, data engineering, and organizational leadership.
 
 [Blog](/blog)
 
-[LinkedIn](https://www.linkedin.com/in/stephen-bobick) 
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/stephen-bobick)
+- [Dev.to](https://dev.to/sbobick)
