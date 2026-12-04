@@ -1,12 +1,22 @@
 theme: jekyll-theme-midnight
 
 title: Stephen Bobick
-tagline:  Engineering leader in Washington State
-description:  Engineering leader in Washington State
-logo:  /images/stephen-bobick.jpg
+tagline: Engineering leader in Washington State
+description: Engineering leader in Washington State
+logo: /images/stephen-bobick.jpg
 url: https://stephenbobick.com
+author: Stephen Bobick
+
+# Generates the Person schema
+social:
+  name: Stephen Bobick
+  links:
+    - https://www.linkedin.com/in/stephen-bobick
+    - https://dev.to/sbobick
+    - https://github.com/stephenbobick
 
 # Ensures that blog posts live at stephenbobick.com/blog/[title] rather than a date-based path (blog posts have a date component in their names)
 permalink: /blog/:title/
 plugins:
   - jekyll-sitemap
+  - jekyll-seo-tag
