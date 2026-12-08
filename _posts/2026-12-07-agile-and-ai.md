@@ -136,4 +136,4 @@ best ideas action items.
 Whatever a team tries, I'd keep the humans in the conversations that build shared understanding, and let AI handle the administrative work around them.
 
 ---
-*Stephen Bobick is an engineering leader in Bellevue, WA with over 15 years of management experience and over 15 years of hands-on software development. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick) | [More writing](https://stephenbobick.com/blog)*
+*Stephen Bobick is an engineering leader in Bellevue, WA, with over 15 years of management experience and over 15 years of hands-on software development. Connect with him on [LinkedIn](https://www.linkedin.com/in/stephen-bobick) | [More writing](https://stephenbobick.com/blog)*
