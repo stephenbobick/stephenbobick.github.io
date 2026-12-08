@@ -1,6 +1,7 @@
 ---
 title:  "Implications for Agile in the World of AI"
 description:  "An engineering leader's view of how Agile is impacted by AI"
+image: /images/stephen-bobick.jpg
 ---
 ## Implications for Agile in the World of AI
 
