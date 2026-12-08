@@ -2,6 +2,7 @@
 title:  "Implications for Agile in the World of AI"
 description:  "An engineering leader's view of how Agile is impacted by AI"
 ---
+## Implications for Agile in the World of AI
 
 ## Context
 
